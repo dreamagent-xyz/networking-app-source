@@ -172,7 +172,7 @@ sudo mv android-studio /opt/
 #### 4. Clone and Build
 ```bash
 # Clone repository
-git clone https://github.com/vikrant-project/networking-app-source.git
+git clone https://github.com/dreamagent-xyz/networking-app-source.git
 cd networking-app-source
 
 # Make gradlew executable
@@ -218,7 +218,7 @@ brew install --cask android-studio
 #### 4. Clone and Build
 ```bash
 # Clone repository
-git clone https://github.com/vikrant-project/networking-app-source.git
+git clone https://github.com/dreamagent-xyz/networking-app-source.git
 cd networking-app-source
 
 # Make gradlew executable
@@ -253,7 +253,7 @@ java -version
 #### 4. Clone and Build
 ```cmd
 # Clone repository
-git clone https://github.com/vikrant-project/networking-app-source.git
+git clone https://github.com/dreamagent-xyz/networking-app-source.git
 cd networking-app-source
 
 # Build using Gradle wrapper (Windows)
@@ -494,7 +494,7 @@ adb shell getprop ro.build.version.sdk
 We welcome contributions! Here's how you can help:
 
 ### Reporting Bugs
-1. Check existing [Issues](https://github.com/vikrant-project/networking-app-source/issues)
+1. Check existing [Issues](https://github.com/dreamagent-xyz/networking-app-source/issues)
 2. Create new issue with:
    - Device model and Android version
    - Steps to reproduce
@@ -563,8 +563,8 @@ SOFTWARE.
 
 ## 📞 Contact & Support
 
-- **GitHub Issues**: [Report bugs or request features](https://github.com/vikrant-project/networking-app-source/issues)
-- **Project Repository**: [github.com/vikrant-project/networking-app-source](https://github.com/vikrant-project/networking-app-source)
+- **GitHub Issues**: [Report bugs or request features](https://github.com/dreamagent-xyz/networking-app-source/issues)
+- **Project Repository**: [github.com/dreamagent-xyz/networking-app-source](https://github.com/dreamagent-xyz/networking-app-source)
 
 ---
 
@@ -574,6 +574,6 @@ SOFTWARE.
 
 ⭐ Star this repo if you find it useful!
 
-[Report Bug](https://github.com/vikrant-project/networking-app-source/issues) · [Request Feature](https://github.com/vikrant-project/networking-app-source/issues) · [Documentation](https://github.com/vikrant-project/networking-app-source/wiki)
+[Report Bug](https://github.com/dreamagent-xyz/networking-app-source/issues) · [Request Feature](https://github.com/dreamagent-xyz/networking-app-source/issues) · [Documentation](https://github.com/dreamagent-xyz/networking-app-source/wiki)
 
 </div>

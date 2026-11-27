@@ -84,7 +84,7 @@ A complete, production-ready Android network packet capture application with **6
 
 ### 🌐 GitHub Repository
 
-**URL**: https://github.com/vikrant-project/networking-app-source
+**URL**: https://github.com/dreamagent-xyz/networking-app-source
 
 **Status**: ✅ Public repository
 **Files**: 63 files successfully pushed
@@ -152,11 +152,11 @@ Soul Devil offers similar functionality with:
 
 ---
 
-**Repository**: https://github.com/vikrant-project/networking-app-source
+**Repository**: https://github.com/dreamagent-xyz/networking-app-source
 
 **Clone Command**: 
 ```bash
-git clone https://github.com/vikrant-project/networking-app-source.git
+git clone https://github.com/dreamagent-xyz/networking-app-source.git
 ```
 
 **Quick Start**:
